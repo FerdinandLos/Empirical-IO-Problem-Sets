@@ -1,11 +1,3 @@
-# Empirical IO
+# Empirical Industrial Organization Problem Sets
 
-Course materials, problem sets, and analysis for Empirical Industrial Organization.
-
-## Contents
-
-- `PS2/` - Problem Set 2
-
-## Getting Started
-
-Instructions for setup and running analysis will be added as the project develops.
+In this respository, I implement different I. O. methods in small empirical problems and explain the results with theoretical foundation.
